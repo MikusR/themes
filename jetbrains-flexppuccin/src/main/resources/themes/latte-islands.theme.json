@@ -70,6 +70,18 @@
     "Island": {
       "borderColor": "toolbarBackground"
     },
+    "alt": {
+      "MainWindow.background": "toolbarBackground",
+      "MainToolbar.background": "toolbarBackground",
+      "ToolWindow.Stripe.background": "toolbarBackground",
+      "StatusBar.background": "toolbarBackground",
+      "ToolWindow.Header.inactiveBackground": "panelBackground",
+      "ToolWindow.background": "panelBackground",
+      "Island.borderColor": "toolbarBackground",
+      "Borders.color": "borderColor",
+      "Borders.ContrastBorderColor": "separatorColor",
+      "ToolWindow.Header.borderColor": "borderColor"
+    },
     "ActionButton": {
       "hoverBackground": "hoverBackground",
       "pressedBackground": "hoverBackground",
@@ -82,6 +94,16 @@
       "informativeBackground": "#1e66f51a",
       "informativeBorderColor": "#1e66f51a",
       "informativeForeground": "primaryForeground",
+      "infoBackground": "#1e66f51a",
+      "infoBorderColor": "#1e66f51a",
+      "infoMutedBackground": "panelBackground",
+      "infoMutedBorderColor": "separatorColor",
+      "neutralMutedBackground": "panelBackground",
+      "neutralMutedBorderColor": "separatorColor",
+      "successBackground": "#40a02b1a",
+      "successBorderColor": "#40a02b1a",
+      "aiBackground": "#8839ef1a",
+      "aiBorderColor": "#8839ef1a",
       "warningBackground": "#fe640b1a",
       "warningBorderColor": "#fe640b1a",
       "warningForeground": "primaryForeground"
@@ -138,6 +160,8 @@
         "iconColor": "accentColor",
         "nonEditableBackground": "secondaryBackground"
       },
+      "background": "secondaryBackground",
+      "disabledBackground": "panelBackground",
       "modifiedItemForeground": "accentColor",
       "nonEditableBackground": "secondaryBackground",
       "selectionBackground": "selectionBackground"
@@ -227,13 +251,22 @@
       "rowHeight": "24",
       "selectionInactiveBackground": "selectionInactiveBackground"
     },
+    "MainMenu": {
+      "background": "toolbarBackground",
+      "foreground": "primaryForeground",
+      "selectionBackground": "hoverBackground",
+      "selectionForeground": "primaryForeground"
+    },
     "MainToolbar": {
       "Dropdown": {
+        "background": "toolbarBackground",
         "hoverBackground": "hoverBackground",
+        "transparentHoverBackground": "hoverBackground",
         "maxWidth": 350,
         "pressedBackground": "hoverBackground"
       },
       "Icon": {
+        "background": "toolbarBackground",
         "hoverBackground": "hoverBackground",
         "insets": "5,5,5,5",
         "pressedBackground": "hoverBackground"
@@ -317,7 +350,23 @@
       "lightSelectionBackground": "selectionBackground",
       "tagBackground": "panelBackground"
     },
+    "Menu": {
+      "background": "panelBackground"
+    },
+    "MenuItem": {
+      "background": "panelBackground"
+    },
+    "OnePixelDivider": {
+      "background": "separatorColor"
+    },
+    "PopupMenu": {
+      "background": "panelBackground"
+    },
     "Popup": {
+      "background": "panelBackground",
+      "Toolbar": {
+        "background": "panelBackground"
+      },
       "Advertiser": {
         "background": "panelBackground",
         "fontSizeOffset": -1,
@@ -393,9 +442,18 @@
     "Slider": {
       "background": "panelBackground"
     },
+    "SpeedSearch": {
+      "background": "panelBackground",
+      "borderColor": "separatorColor"
+    },
     "StatusBar": {
       "Breadcrumbs": {
-        "chevronInset": 0
+        "chevronInset": 0,
+        "hoverBackground": "hoverBackground"
+      },
+      "Widget": {
+        "hoverBackground": "hoverBackground",
+        "pressedBackground": "hoverBackground"
       },
       "borderColor": "transparent",
       "background": "toolbarBackground",
@@ -435,6 +493,15 @@
     "ToolBar": {
       "background": "panelBackground",
       "borderHandleColor": "secondaryAccentColor"
+    },
+    "TitlePane": {
+      "background": "toolbarBackground",
+      "inactiveBackground": "toolbarBackground"
+    },
+    "ToolTip": {
+      "background": "panelBackground",
+      "borderColor": "separatorColor",
+      "foreground": "primaryForeground"
     },
     "ToolWindow": {
       "Button": {
@@ -548,7 +615,6 @@
       "Checkbox.Foreground.Disabled": "#9f9d96",
       "Checkbox.Foreground.Disabled.Dark": "#9f9d96",
       "Checkbox.Foreground.Selected": "#8839ef",
-      "Checkbox.Foreground.Selected.Dark": "#8839ef",
       "Tree.iconColor": "#100f0f"
     }
   }

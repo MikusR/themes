@@ -10,7 +10,7 @@ plugins {
     // Kotlin support
     id("org.jetbrains.kotlin.jvm") version "2.4.10"
     // Gradle IntelliJ Platform Plugin
-    id("org.jetbrains.intellij.platform") version "2.18.1"
+    id("org.jetbrains.intellij.platform") version "2.20.1"
     // Gradle Changelog Plugin
     id("org.jetbrains.changelog") version "2.5.0"
 }
@@ -53,6 +53,7 @@ intellijPlatform {
 
     ideaVersion {
       sinceBuild.set(providers.gradleProperty("pluginSinceBuild"))
+      untilBuild.set(provider { null })
     }
   }
 
@@ -96,7 +97,8 @@ tasks {
     patchPluginXml {
         pluginVersion.set(providers.gradleProperty("pluginVersion"))
         sinceBuild.set(providers.gradleProperty("pluginSinceBuild"))
-        untilBuild.set(providers.gradleProperty("pluginUntilBuild"))
+        // Theme-only plugin: leave the upper bound open so new IDE releases are not blocked
+        untilBuild.set(provider { null })
 
         // Get the latest available change notes from the changelog file
         changeNotes.set(

@@ -99,6 +99,18 @@ secondary_accent: "yellow"
     "Island": {
       "borderColor": "toolbarBackground"
     },
+    "alt": { {#- Alternate palette the IDE can switch to (2026.3+); otherwise inherited from Islands Light #}
+      "MainWindow.background": "toolbarBackground",
+      "MainToolbar.background": "toolbarBackground",
+      "ToolWindow.Stripe.background": "toolbarBackground",
+      "StatusBar.background": "toolbarBackground",
+      "ToolWindow.Header.inactiveBackground": "panelBackground",
+      "ToolWindow.background": "panelBackground",
+      "Island.borderColor": "toolbarBackground",
+      "Borders.color": "borderColor",
+      "Borders.ContrastBorderColor": "separatorColor",
+      "ToolWindow.Header.borderColor": "borderColor"
+    },
     {%- endif %}
     "ActionButton": {
       "hoverBackground": "hoverBackground",
@@ -112,6 +124,16 @@ secondary_accent: "yellow"
       "informativeBackground": "{{ self::banner_background(color = blue) }}",
       "informativeBorderColor": "{{ self::banner_background(color = blue) }}",
       "informativeForeground": "primaryForeground",
+      "infoBackground": "{{ self::banner_background(color = blue) }}",
+      "infoBorderColor": "{{ self::banner_background(color = blue) }}",
+      "infoMutedBackground": "panelBackground",
+      "infoMutedBorderColor": "separatorColor",
+      "neutralMutedBackground": "panelBackground",
+      "neutralMutedBorderColor": "separatorColor",
+      "successBackground": "{{ self::banner_background(color = green) }}",
+      "successBorderColor": "{{ self::banner_background(color = green) }}",
+      "aiBackground": "{{ self::banner_background(color = mauve) }}",
+      "aiBorderColor": "{{ self::banner_background(color = mauve) }}",
       "warningBackground": "{{ self::banner_background(color = peach) }}",
       "warningBorderColor": "{{ self::banner_background(color = peach) }}",
       "warningForeground": "primaryForeground"
@@ -168,6 +190,8 @@ secondary_accent: "yellow"
         "iconColor": "accentColor",
         "nonEditableBackground": "secondaryBackground"
       },
+      "background": "secondaryBackground",
+      "disabledBackground": "panelBackground",
       "modifiedItemForeground": "accentColor",
       "nonEditableBackground": "secondaryBackground",
       "selectionBackground": "selectionBackground"
@@ -257,13 +281,22 @@ secondary_accent: "yellow"
       "rowHeight": "24",
       "selectionInactiveBackground": "selectionInactiveBackground"
     },
+    "MainMenu": {
+      "background": "toolbarBackground",
+      "foreground": "primaryForeground",
+      "selectionBackground": "hoverBackground",
+      "selectionForeground": "primaryForeground"
+    },
     "MainToolbar": { {#- The bar at the very top, with the run icons/project switcher #}
       "Dropdown": {
+        "background": "toolbarBackground",
         "hoverBackground": "hoverBackground",
+        "transparentHoverBackground": "hoverBackground",
         "maxWidth": 350,
         "pressedBackground": "hoverBackground"
       },
       "Icon": {
+        "background": "toolbarBackground",
         "hoverBackground": "hoverBackground",
         "insets": "5,5,5,5",
         "pressedBackground": "hoverBackground"
@@ -351,7 +384,23 @@ secondary_accent: "yellow"
       "lightSelectionBackground": "selectionBackground",
       "tagBackground": "panelBackground"
     },
+    "Menu": {
+      "background": "panelBackground"
+    },
+    "MenuItem": {
+      "background": "panelBackground"
+    },
+    "OnePixelDivider": {
+      "background": "separatorColor"
+    },
+    "PopupMenu": {
+      "background": "panelBackground"
+    },
     "Popup": {
+      "background": "panelBackground",
+      "Toolbar": {
+        "background": "panelBackground"
+      },
       "Advertiser": {
         "background": "panelBackground",
         "fontSizeOffset": -1,
@@ -427,9 +476,18 @@ secondary_accent: "yellow"
     "Slider": {
       "background": "panelBackground"
     },
+    "SpeedSearch": {
+      "background": "panelBackground",
+      "borderColor": "separatorColor"
+    },
     "StatusBar": { {#- The bar at the bottom where line number/columns, file type, file encoding, etc is displayed #}
       "Breadcrumbs": {
-        "chevronInset": 0
+        "chevronInset": 0,
+        "hoverBackground": "hoverBackground"
+      },
+      "Widget": {
+        "hoverBackground": "hoverBackground",
+        "pressedBackground": "hoverBackground"
       },
       {%- if islands %}
       "borderColor": "transparent",
@@ -474,6 +532,15 @@ secondary_accent: "yellow"
     "ToolBar": {
       "background": "panelBackground",
       "borderHandleColor": "secondaryAccentColor"
+    },
+    "TitlePane": {
+      "background": "toolbarBackground",
+      "inactiveBackground": "toolbarBackground"
+    },
+    "ToolTip": {
+      "background": "panelBackground",
+      "borderColor": "separatorColor",
+      "foreground": "primaryForeground"
     },
     "ToolWindow": {
       "Button": {
@@ -591,7 +658,6 @@ secondary_accent: "yellow"
       "Checkbox.Foreground.Disabled": "{{ overlay0.hex }}",
       "Checkbox.Foreground.Disabled.Dark": "{{ overlay0.hex }}",
       "Checkbox.Foreground.Selected": "{{ flavor.colors[accent].hex }}",
-      "Checkbox.Foreground.Selected.Dark": "{{ flavor.colors[accent].hex }}",
       "Tree.iconColor": "{{ text.hex }}"
     }
   }

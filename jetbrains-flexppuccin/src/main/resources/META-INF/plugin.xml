@@ -2,7 +2,7 @@
 <idea-plugin>
   <id>com.github.mikusr.flexppuccin</id>
   <name>Flexppuccin</name>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <vendor url="https://github.com/mikusr">mikusr</vendor>
   <description><![CDATA[
 <h2>Flexppuccin: Warm Catppuccin Latte with Flexoki Paper Tones</h2>
@@ -41,7 +41,7 @@ The cool blue-slate backgrounds are replaced with the paper and ink tones of
   <li>Select <strong>Flexppuccin</strong> or <strong>Flexppuccin (no italics)</strong></li>
 </ul>
 ]]></description>
-  <idea-version since-build="231" until-build="262.*"/>
+  <idea-version since-build="231"/>
   <depends>com.intellij.modules.platform</depends>
   <extensions defaultExtensionNs="com.intellij">
     <themeProvider id="com.github.mikusr.flexppuccin" path="/themes/latte.theme.json"/>
